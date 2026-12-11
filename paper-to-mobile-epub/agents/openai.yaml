@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文转手机 EPUB"
+  short_description: "将学术论文 PDF 或已有 EPUB 重排为适合手机连续滚动阅读的 EPUB"
+  default_prompt: "用 $paper-to-mobile-epub 把这篇论文重排成适合手机滚动阅读的 EPUB。"
